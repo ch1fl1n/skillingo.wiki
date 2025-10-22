@@ -9,6 +9,13 @@ This section tracks project risks, their status, and mitigation plans.
 - Categories: Technical, Schedule, Scope, Resource, Security, Compliance, Other
 - Scales: Probability (Low/Med/High) and Impact (Low/Med/High)
 
+## Process
+
+1. Assess: set probability, impact, and exposure.
+2. Plan: define mitigation and contingency.
+3. Monitor: review status regularly and update triggers.
+4. Close: record residual risk and closure date.
+
 ## Index
 
 - Add links to risks here, e.g., [[RSK-001-Short-Title]]
