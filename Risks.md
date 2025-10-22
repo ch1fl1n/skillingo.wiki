@@ -18,4 +18,5 @@ This section tracks project risks, their status, and mitigation plans.
 
 ## Index
 
-- Add links to risks here, e.g., [[RSK-001-Short-Title]]
+- [[RSK-001-Data-Integrity]]
+- Add more links to risks here, e.g., [[RSK-002-Short-Title]]
