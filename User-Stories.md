@@ -10,4 +10,5 @@ This section collects user stories that describe functionality from the user’s
 
 ## Index
 
-- Add links to stories here, e.g., [[US-001-Short-Title]]
+- [[US-001-Onboarding]]
+- Add more links to stories here, e.g., [[US-002-Short-Title]]
