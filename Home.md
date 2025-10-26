@@ -143,4 +143,4 @@ Firestore caching, compressed images, pagination, lazy loading, and code minific
 
 ---
 
-**Skillingo** empowers users to learn, create, and share — transforming personal growth into a collective journey through gamified education. 🌱🚀
+**Skillingo** empowers users to learn, create, and share — transforming personal growth into a collective journey through gamified education. 
