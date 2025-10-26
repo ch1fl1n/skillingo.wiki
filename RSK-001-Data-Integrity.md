@@ -1,45 +1,41 @@
 # RSK-001-Data-Integrity
 
-Category: Security
-Owner: Team
-Status: Open
+Category: Security  
+Owner: Team  
+Status: Open  
 
 ## Description
 
-Concurrent edits and vandalism may compromise the accuracy of game-related wiki content (similar to Wikipedia). Lost updates or malicious changes impact trust and user experience in the in-app wiki.
+Inaccurate or vandalized content within the in-app wiki could reduce user trust and learning quality. Lost updates or unauthorized edits can degrade reliability.
 
 ## Assessment
 
-- Probability: Medium
-- Impact: High
-- Exposure (P x I): High
+- Probability: Medium  
+- Impact: High  
+- Exposure (P × I): High  
 
 ## Triggers
 
-- Increased edit conflicts or reverts
-- Sudden spikes in anonymous edits or flagged contributions
+- Increased edit conflicts or flagged posts  
+- Spikes in anonymous or unmoderated contributions  
 
 ## Mitigation Plan
 
-- Implement content versioning with history and rollback
-- Introduce moderation workflow and rate limiting for new/anonymous editors
-- Use optimistic locking or ETags to prevent lost updates
-- Maintain audit logs and alerts for suspicious patterns
+- Implement content versioning and rollback  
+- Enforce moderation queue before publishing  
+- Use optimistic locking or Firestore ETags to prevent overwrites  
+- Maintain audit logs and alerts for anomalies  
 
 ## Contingency Plan
 
-- Rapid revert to last known good version; temporarily restrict edits
-- Communicate incident and recovery in release notes/status page
+- Rollback to last valid version and restrict edits temporarily  
+- Communicate incident status to users transparently  
 
 ## Monitoring
 
-- Track revert ratio, conflict rate, and flagged edits; weekly review in standup
+- Track revert ratio, conflict rate, and flagged post metrics; review weekly  
 
 ## Traceability
 
-- Related Requirements: performance and caching constraints may affect consistency; future moderation requirement TBD
-- Related User Stories: wiki search/read/edit stories (to be added)
-
-## Notes
-
-- Residual risk should be reassessed post-launch based on real edit volumes
+- Related Requirements: [[R-001-Performance]] (data sync)  
+- Related User Stories: [[US-003-Community-Contribution]]
