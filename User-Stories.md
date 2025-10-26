@@ -8,7 +8,8 @@ This section collects user stories that describe functionality from the user’s
 - Page name: US-XXX-Short-Title
 - Keep one story per page; keep it small (INVEST)
 
-## Index
+# Index
 
 - [[US-001-Onboarding]]
-- Add more links to stories here, e.g., [[US-002-Short-Title]]
+- [[US-002-Progress-Tracking]]
+- [[US-003-Community-Contribution]]
