@@ -4,24 +4,28 @@ Welcome to the Muvil Wiki.
 
 Use this space to document the project’s purpose, architecture, APIs, and workflows. Keep pages concise and link related content.
 
-- [[SMART Criteria]]
-- [[User Stories]]
-- [[Requirements]]
+- [[SMART Criteria]]  
+- [[User Stories]]  
+- [[Requirements]]  
 - [[Risks]]
 
-#Skillingo Wiki — Unified MVP Documentation
+# Skillingo Wiki — Unified MVP Documentation
 
 ## Project Overview
 
-**Skillingo** is a dual-purpose mobile application designed to enhance **21st-century skills** through gamified learning while also offering a **community-driven video game wiki platform**.
+**Skillingo** is a dual-purpose mobile application inspired by **Duolingo**, designed to enhance **21st-century skills** through gamified, community-driven learning experiences.
 
-### Core Concepts
+The app combines **interactive lessons**, **progress tracking**, and a **collaborative knowledge hub**, where learners can create and share their own micro-challenges, tips, and insights to help others improve key soft skills.
+
+---
+
+## Core Concepts
 
 1. **Learning Module — 21st-Century Skills**  
-   A gamified educational platform focused on **Communication, Collaboration, Creativity, and Critical Thinking**, with interactive lessons and real-time progress tracking.
+   A gamified educational platform focused on **Communication, Collaboration, Creativity, and Critical Thinking**, featuring structured lessons, interactive challenges, and progress analytics.
 
-2. **Video Game Wiki Module**  
-   A collaborative and structured environment for users to discover, search, and contribute information about various video game universes.
+2. **Community Hub — Shared Learning**  
+   A secondary module where users can **share short lessons, learning streaks, and insights**, reinforcing a culture of peer learning and continuous improvement.
 
 ---
 
@@ -30,13 +34,13 @@ Use this space to document the project’s purpose, architecture, APIs, and work
 | Module | Objective |
 |--------|------------|
 | **21st-Century Skills** | Provide an engaging and effective learning experience through lessons, challenges, and real-time feedback. |
-| **Video Game Wiki** | Deliver a fast, reliable, and community-driven mobile platform to organize and share video game knowledge. |
+| **Community Hub** | Enable users to share, explore, and rate community-created learning content to foster motivation and collaboration. |
 
 ---
 
 ## Success Criteria
 
-### 1. 21st-Century Skills App
+### 1. 21st-Century Skills Module
 
 | Category | Criterion |
 |-----------|------------|
@@ -45,24 +49,24 @@ Use this space to document the project’s purpose, architecture, APIs, and work
 | **Gamification Impact** | 70% of users report higher motivation than with traditional learning tools. |
 | **Usability** | App maintains 95% crash-free rate and loads under 3 seconds. |
 
-### 2. Video Game Wiki
+### 2. Community Hub
 
 | Category | Criterion |
 |-----------|------------|
-| **Performance** | Pages and searches load in under 2 seconds 95% of the time. |
-| **Content Coverage** | Each major game universe has at least 50 verified entries in the first release phase. |
-| **Community Interaction** | 60% of users contribute edits or comments within their first month. |
-| **Security** | 0 unauthorized edits thanks to moderation and verification systems. |
+| **Participation** | 60% of users post or rate at least one community challenge in their first month. |
+| **Quality Control** | 90% of published content passes moderation checks. |
+| **Engagement** | 75% of users interact weekly with shared lessons or discussions. |
+| **Security** | 0 unauthorized content edits or data breaches. |
 
 ---
 
 ## Requirements & Constraints
 
-| Type | 21st-Century Skills | Video Game Wiki |
-|------|---------------------|------------------|
-| **Functional** | Real-time progress tracking, authentication, gamification. | User registration, wiki browsing, content contribution. |
-| **Non-Functional** | Performance, security, accessibility. | Fast loading, cross-platform design, data protection. |
-| **Constraints** | 6-month development window, limited budget for advanced AI feedback. | 8-month release target, limited backend for heavy media hosting. |
+| Type | 21st-Century Skills | Community Hub |
+|------|---------------------|----------------|
+| **Functional** | Real-time progress tracking, authentication, gamification. | User-generated content, moderation system, rating and feedback tools. |
+| **Non-Functional** | Performance, accessibility, data protection. | Scalability, content validation, smooth integration with main learning module. |
+| **Constraints** | 6-month development window, limited budget for adaptive AI feedback. | 8-month release target, limited cloud storage for user media. |
 
 ---
 
@@ -70,10 +74,10 @@ Use this space to document the project’s purpose, architecture, APIs, and work
 
 | Type | Risk | Mitigation |
 |------|------|-------------|
-| **Technical** | Firebase cost overruns or data leaks. | Strict Firestore rules, usage monitoring, aggressive caching. |
-| **Gamification** | Low engagement or poor reward balance. | A/B testing, adaptive rewards, user feedback analysis. |
-| **Community** | Malicious or false wiki submissions. | Mandatory moderation queue, content validation, reputation system. |
-| **Scalability** | Performance degradation at scale. | Pagination, lazy loading, Firestore transactions. |
+| **Technical** | Firebase cost overruns or performance bottlenecks. | Optimize queries, use caching and usage limits. |
+| **Engagement** | Users may lose interest after initial use. | Progressive challenges, achievement badges, and community rewards. |
+| **Community** | Low-quality or inappropriate shared content. | Content moderation, report system, and reputation-based posting limits. |
+| **Scalability** | Slow performance under high load. | Implement lazy loading, pagination, and Firestore indexing. |
 
 ---
 
@@ -81,8 +85,7 @@ Use this space to document the project’s purpose, architecture, APIs, and work
 
 ### Client-Server Model
 
-#**(HERE I WILL PUT AN IMAGE LATER)**
-
+# **(HERE I WILL PUT AN IMAGE LATER)**
 
 ---
 
@@ -93,50 +96,51 @@ Use this space to document the project’s purpose, architecture, APIs, and work
 - **`users`** → Basic info, XP, level, stats  
 - **`userProgress`** → Individual progress by skill  
 - **`lessons`** → Lesson metadata (title, difficulty, XP, type)  
-- **`wikiEntries`** → Video game articles with moderation status  
-- **`moderationQueue`** → Pending entries and admin notes  
+- **`communityPosts`** → User-created lessons, tips, or challenges  
+- **`moderationQueue`** → Pending community submissions for review  
 
 ---
 
-##  Gamification System
+## Gamification System
 
 | Event | XP Earned |
 |--------|------------|
 | Lesson completed | 10–50 XP |
 | Daily login | 5 XP |
 | 7-day streak | +10 XP/day |
-| Approved wiki contribution | 20 XP |
+| Approved community contribution | 20 XP |
 
 **Level formula:** `level = floor(sqrt(totalXP / 100))`
 
 ### Achievements
--  *Hot Streak* — 7-day login streak  
--  *Lesson Master* — Complete all lessons in one skill  
--  *Wiki Contributor* — 5 approved entries  
--  *Perfectionist* — Score 100% on 10 lessons  
+- *Hot Streak* — 7-day login streak  
+- *Lesson Master* — Complete all lessons in one skill  
+- *Community Mentor* — Share 5 approved micro-lessons  
+- *Perfectionist* — Score 100% on 10 lessons  
 
 ---
 
-##  Security & Data Rules
+## Security & Data Rules
 
-- Users can only access their own progress data.  
-- Public wiki entries are read-only once published.  
-- Only admins can moderate or delete content.  
-- Session tokens expire after 30 days.  
+- Users can only access and modify their own learning data.  
+- Community posts are read-only after approval.  
+- Admins and moderators manage reported content.  
+- Session tokens expire after 30 days for security.  
 
 ---
 
-##  Performance Targets
+## Performance Targets
 
 | Feature | Target Load Time |
 |----------|------------------|
 | App Launch | < 2s |
 | Lesson Load | < 1.5s |
-| Wiki Search | < 2s |
-| Wiki Page | < 2s |
+| Community Feed | < 2s |
+| Post Detail | < 2s |
 
 **Optimization Strategies:**  
 Firestore caching, compressed images, pagination, lazy loading, and code minification.
 
+---
 
-**Skillingo** merges learning and community — empowering users to grow skills, share knowledge, and engage through gamified experiences. 🚀
+**Skillingo** empowers users to learn, create, and share — transforming personal growth into a collective journey through gamified education. 🌱🚀
