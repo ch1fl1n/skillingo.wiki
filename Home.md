@@ -9,9 +9,9 @@ Use this space to document the project’s purpose, architecture, APIs, and work
 - [[Requirements]]  
 - [[Risks]]
 
-# Skillingo Wiki — Unified MVP Documentation
+## Skillingo Wiki — Unified MVP Documentation
 
-## Project Overview
+### Project Overview
 
 **Skillingo** is a dual-purpose mobile application inspired by **Duolingo**, designed to enhance **21st-century skills** through gamified, community-driven learning experiences.
 
@@ -19,7 +19,7 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Core Concepts
+### Core Concepts
 
 1. **Learning Module — 21st-Century Skills**  
    A gamified educational platform focused on **Communication, Collaboration, Creativity, and Critical Thinking**, featuring structured lessons, interactive challenges, and progress analytics.
@@ -29,7 +29,7 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Objectives
+### Objectives
 
 | Module | Objective |
 |--------|------------|
@@ -38,9 +38,9 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Success Criteria
+### Success Criteria
 
-### 1. 21st-Century Skills Module
+#### 1. 21st-Century Skills Module
 
 | Category | Criterion |
 |-----------|------------|
@@ -49,7 +49,7 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 | **Gamification Impact** | 70% of users report higher motivation than with traditional learning tools. |
 | **Usability** | App maintains 95% crash-free rate and loads under 3 seconds. |
 
-### 2. Community Hub
+#### 2. Community Hub
 
 | Category | Criterion |
 |-----------|------------|
@@ -60,7 +60,7 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Requirements & Constraints
+### Requirements & Constraints
 
 | Type | 21st-Century Skills | Community Hub |
 |------|---------------------|----------------|
@@ -70,7 +70,7 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Risks
+### Risks
 
 | Type | Risk | Mitigation |
 |------|------|-------------|
@@ -81,17 +81,17 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Technical Architecture
+### Technical Architecture
 
-### Client-Server Model
+#### Client-Server Model
 
 # **(HERE I WILL PUT AN IMAGE LATER)**
 
 ---
 
-## Database Design (Firestore)
+### Database Design (Firestore)
 
-### Collections Overview
+#### Collections Overview
 
 - **`users`** → Basic info, XP, level, stats  
 - **`userProgress`** → Individual progress by skill  
@@ -101,7 +101,7 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Gamification System
+### Gamification System
 
 | Event | XP Earned |
 |--------|------------|
@@ -112,7 +112,8 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 **Level formula:** `level = floor(sqrt(totalXP / 100))`
 
-### Achievements
+#### Achievements
+
 - *Hot Streak* — 7-day login streak  
 - *Lesson Master* — Complete all lessons in one skill  
 - *Community Mentor* — Share 5 approved micro-lessons  
@@ -120,7 +121,7 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Security & Data Rules
+### Security & Data Rules
 
 - Users can only access and modify their own learning data.  
 - Community posts are read-only after approval.  
@@ -129,7 +130,7 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 ---
 
-## Performance Targets
+### Performance Targets
 
 | Feature | Target Load Time |
 |----------|------------------|
@@ -143,4 +144,4 @@ Firestore caching, compressed images, pagination, lazy loading, and code minific
 
 ---
 
-**Skillingo** empowers users to learn, create, and share — transforming personal growth into a collective journey through gamified education. 
+**Skillingo** empowers users to learn, create, and share — transforming personal growth into a collective journey through gamified education.

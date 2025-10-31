@@ -16,7 +16,7 @@ This section tracks project risks, their status, and mitigation plans.
 3. Monitor: review status regularly and update triggers.
 4. Close: record residual risk and closure date.
 
-# Index
+## Index
 
 - [[RSK-001-Data-Integrity]]
 - [[RSK-002-Low-Engagement]]
