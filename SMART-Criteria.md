@@ -27,21 +27,6 @@ Example phrasing:
 
 ---
 
-## Examples tailored to this project
-
-### App — 21st-Century Skills
-
-- **Specific:** Registered learners using the mobile app.  
-- **Measurable:** ≥85% complete ≥3 lessons/week; <2s delay updating skill levels.  
-- **Achievable:** Within current backend capacity and sprint velocity.  
-- **Relevant:** Improves learning engagement and perceived value.  
-- **Time-bound:** Achieve within the first 12 weeks post-launch.
-
-**SMART statement:**  
-“Within 12 weeks of launch, at least 85% of active learners complete 3+ lessons per week and skill levels update in <2s after completion.”
-
----
-
 ### Knowledge Wiki (Internal)
 
 - **Specific:** Learners exploring in-app wiki sections with skill-related articles.  
