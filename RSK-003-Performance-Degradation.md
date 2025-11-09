@@ -30,10 +30,6 @@ As the user base grows, Firestore reads/writes and UI rendering may slow down, i
 - Deploy Cloud Functions to handle heavy computations  
 - Scale read replicas or enable CDN-level caching  
 
-## Monitoring
-
-- Firebase Performance metrics and real-time latency alerts  
-
 ## Traceability
 
 - Related Requirements: [[R-001-Performance]]  

@@ -15,9 +15,6 @@ Targets are inspired by popular learning platforms such as Duolingo and Notion-s
 - Wiki article view (95th percentile): < 2 seconds  
 - Smooth scrolling and animation stability: 60 FPS average  
 
-**Verification method:**  
-Automated performance tests, Firebase Performance metrics, and Android Studio profiler validation. Server-side APM used for wiki endpoints.
-
 ## Constraints & Assumptions
 
 - Mid-range device profile used for benchmarks (4 GB RAM, 4G/30 Mbps).  

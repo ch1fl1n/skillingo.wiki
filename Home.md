@@ -74,7 +74,6 @@ The app combines **interactive lessons**, **progress tracking**, and a **collabo
 
 | Type | Risk | Mitigation |
 |------|------|-------------|
-| **Technical** | Firebase cost overruns or performance bottlenecks. | Optimize queries, use caching and usage limits. |
 | **Engagement** | Users may lose interest after initial use. | Progressive challenges, achievement badges, and community rewards. |
 | **Community** | Low-quality or inappropriate shared content. | Content moderation, report system, and reputation-based posting limits. |
 | **Scalability** | Slow performance under high load. | Implement lazy loading, pagination, and Firestore indexing. |
